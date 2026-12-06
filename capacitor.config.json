@@ -1,0 +1,25 @@
+﻿{
+  "appId": "com.creditmanager.app",
+  "appName": "Credit Manager",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#070B14",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#070B14",
+      "overlaysWebView": false
+    },
+    "CapacitorSQLite": {
+      "iosDatabaseLocation": "Library/CapacitorDatabase",
+      "iosIsEncryption": false,
+      "androidIsEncryption": false,
+      "electronIsEncryption": false
+    },
+    "LocalNotifications": {
+      "iconColor": "#10B981"
+    }
+  }
+}
